@@ -1,0 +1,20 @@
+Software Engineering Fundamentals: Group Lab Report
+Topics: Git and GitHub, SDLC and UML, Agile Methodology
+1. Introduction
+This report summarizes challenges encountered during the three Software Engineering laboratory exercises, covering version control, software modeling, code quality, and Agile development.
+2. Challenges Encountered
+Lab 1: Git and GitHub
+
+Understanding branches, commits, remote repositories, and pull requests required practice. Managing changes between local and remote branches was also challenging.
+
+Lab 2: SDLC and UML
+
+Creating UML diagrams required understanding actors, classes, relationships, and activity flows. Configuring ESLint and interpreting its error messages also required careful attention.
+
+Lab 3: Agile Methodology
+
+Applying Agile concepts to a mock project required distinguishing user stories from tasks. Prioritizing requirements, estimating effort, and organizing a Scrum board also presented challenges.
+3. Lessons Learned
+The exercises provided practical experience with Git and GitHub, UML diagrams, ESLint, code refactoring, Agile principles, Scrum roles, and sprint planning.
+4. Conclusion
+The exercises connected software engineering theory with practical development activities. Overcoming challenges involving tools, diagrams, version control, and project organization improved our technical understanding and problem-solving skills.
